@@ -1,0 +1,5 @@
+# Introduction
+#### IP4M: An integrated platform for mass spectrometry-based metabolomics data analysis
+IP4M is an integrated platform for mass spectrometry-based metabolomics data analysis. It contains 57 independent tools which covers almost all the basic and advanced demands of computational metabolomics, including peak identification and annotation, raw data and peak table preprocessing, difference analysis, correlation analysis, cluster and sub-cluster analysis, linear regression analysis, pathway and enrichment analysis, ROC analysis, Venn analysis, sample size and power analysis, and many others (figure 1). <br> <br>
+The strengths of IP4M are comprehensive supports to usual steps, many functions for extended analysis, rich knowledgebase, and options for customizable operations and integrated workflows. Some demo outputs are shown as figure 2.<br> <br>
+Currently, IP4M is a local application considering the heavy burden of big raw data uploading and data privacy. It is open source, green, and easy to use.

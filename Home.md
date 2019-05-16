@@ -23,8 +23,6 @@ Figure 2
 2 . [Demo data.zip]()  
 3 . [Manual.pdf]()  
 4 . [How to use (video)]()  
-<a href="https://www.baidu.com/" target="_blank">百度</a>
-<a href="http://write.blog.csdn.net/postlist" target="_blank">跳到自己博客列表</a>
 
 # Bug report (contact)
 

@@ -1,4 +1,4 @@
 [Introduction](#introduction)  
-[Availability and requirements](#availability_and_requirements)  
+[Availability and requirements](#availability-and-requirements)  
 [Download](#download)  
-[Introduction](#introduction)  
+[Bug report (contact)](#bug-report)  

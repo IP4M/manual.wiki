@@ -20,11 +20,10 @@ Figure 2
 
 # Download
 1 . [IP4M.zip](http://119.136.25.134:9007/source/download?fileName=IP4M_DEV_2019.5.15_R3.6.0.zip)  
-2 . [Demo data.zip]()  
-3 . [Manual.pdf]()  
-4 . [How to use (video)]()  
+2 . [Demo data.zip](https://github.com/IP4M/demo.data)  
+3 . [Manual.pdf](https://github.com/IP4M/manual/raw/master/IP4M.manual.pdf)  
+4 . [How to use (video)](https://github.com/IP4M/manual/raw/master/IP4M.mp4)  
 
-<a href="http://write.blog.csdn.net/postlist" target="_blank">跳到自己博客列表</a>
 
 # Bug report (contact)
 

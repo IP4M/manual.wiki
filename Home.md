@@ -23,6 +23,7 @@ Figure 2
 2 . [Demo data.zip]()  
 3 . [Manual.pdf]()  
 4 . [How to use (video)]()  
+<a href="www.baidu.com" target="_blank">百度</a>
 
 # Bug report (contact)
 

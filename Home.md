@@ -23,7 +23,7 @@ Figure 2
 2 . [Demo data.zip]()  
 3 . [Manual.pdf]()  
 4 . [How to use (video)]()  
-<a href="www.baidu.com" target="_blank">baiud</a>
+<a href="https://www.baidu.com/" target="_blank">baiud</a>
 # Bug report (contact)
 
 [wjia@cc.hawaii.edu](wjia@cc.hawaii.edu);  

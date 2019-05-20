@@ -10,8 +10,8 @@ Figure 1
 Figure 2
 
 # Availability and requirements
-**Source code :** [https://github.com/IP4M](https://github.com/IP4M)  
-**Software :** [http://IP4M.cn](http://IP4M.cn)  
+**Source code and manual:** [https://github.com/IP4M](https://github.com/IP4M)  
+**Software:** [http://IP4M.cn](http://IP4M.cn)  
 **Operating system(s) :** Windows 2007 or higher  
 **Programming language :** Java, Perl, R, Eclipse RCP  
 **Other requirements :** No installation is required. Additional configuration of R, Perl, and python environments are not required. Please download the .zip file, unzip it, and click the only .exe file to launch IP4M directly. Administrator privileges are required.   
@@ -21,8 +21,9 @@ Figure 2
 # Download
 1 . [IP4M.zip](http://119.136.25.134:9007/source/download?fileName=IP4M_DEV_2019.5.15_R3.6.0.zip)  
 2 . [Demo data.zip](https://github.com/IP4M/demo.data)  
-3 . [Manual.pdf](https://github.com/IP4M/manual/raw/master/IP4M.manual-21090517.pdf)  
-4 . [How to use (video)](https://github.com/IP4M/manual/raw/master/IP4M.mp4)  
+3 . [Brief introduction](http://119.136.25.134:9007/source/download?fileName=IP4M-intro.pdf)
+4 . [Manual.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual.pdf)  
+5 . [How to use (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
 
 
 # Bug report (contact)

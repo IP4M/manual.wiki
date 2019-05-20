@@ -21,7 +21,7 @@ Figure 2
 # Download
 1 . [IP4M.zip](http://119.136.25.134:9007/source/download?fileName=IP4M_DEV_2019.5.15_R3.6.0.zip)  
 2 . [Demo data.zip](https://github.com/IP4M/demo.data)  
-3 . [Brief introduction](http://119.136.25.134:9007/source/download?fileName=IP4M-intro.pdf)
+3 . [Brief introduction](http://119.136.25.134:9007/source/download?fileName=IP4M-intro.pdf)  
 4 . [Manual.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual.pdf)  
 5 . [How to use (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
 

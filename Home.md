@@ -5,18 +5,43 @@ The strengths of IP4M are comprehensive functions and useful tools, rich knowled
 
 
 ![](https://github.com/IP4M/manual/blob/master/img/image1.png)
-Figure 1
-![](https://github.com/IP4M/manual/blob/master/img/image2.png)
+Figure 1<br><br>
+![](https://github.com/IP4M/manual/blob/master/img/image2.png)<br>
 Figure 2
 
 # Availability and requirements
 **Source code and manual:** [https://github.com/IP4M](https://github.com/IP4M)  
 **Software:** [http://IP4M.cn](http://IP4M.cn)  
-**Operating system(s) :** Windows 2007 or higher  
+**Operating system(s) :** Windows 2007 or 2010; Ubuntu 16.04 or 18.04; macOS Catalina 10.15  
 **Programming language :** Java, Perl, R, Eclipse RCP  
-**Other requirements :** No installation is required. Additional configuration of R, Perl, and python environments are not required. Please download the .zip file, unzip it, and click the only .exe file to launch IP4M directly. Administrator privileges are required.   
 **License :** GNU GPL.V3  
 **Restrictions to non-academic use :** licence needed
+
+# Installations
+#### For Windows users:
+1.	Download "IP4M-2.0-windows64.zip" and unzip the archive. 
+2.	Launch the program with "IP4M.exe".<br><br>
+Note that:
+All the necessary third-party binaries and libraries have been integrated already.
+No installation is required. Administrator privilege is required.
+The program has been tested in Windows 7 and Windows 10.<br>
+
+#### For Linux users:
+1.	Install "libwebkitgtk", execute command line "sudo apt-get install libwebkitgtk-dev" in terminal.
+2.	Install Perl (>5.8) and Perl modules "File::Basename" "Try::Tiny" "Data::Dumper" "File::Path" "Scalar::Util" "Carp" "POSIX" "FindBin" "File::Copy" "File::Copy::Recursive" "Getopt::Long" "Cwd". Linux OS already has Perl installed and Perl modules can be installed from the Comprehensive Perl Archive Network (CPAN).
+3.	Install R version 3.6.2 (Dark and Stormy Night) and R packages "ape" "biosigner" "Boruta" "Cairo" "car" "caret" "circlize" "ComplexHeatmap" "dplyr" "e1071" "erah" "forcats" "ggplot2" "ggpubr" "ggrepel" "gplots" "gramm4R" "gtools" "Hmisc" "KEGGgraph" "magrittr" "maptools" "metaMS" "mixOmics" "mzR" "pastecs" "pROC" "PRROC" "purrr" "pwr" "randomForest" "readr" "ropls" "stringr" "SummarizedExperiment" "tibble" "tidyr" "imputeLCMD" "ppcor" "tidyverse" "Rgraphviz" "RJSONIO". To download R from https://www.r-project.org/ and install packages from CRAN and Bioconductor.
+4.	Download "IP4M-2.0-Linux64.tar.gz" and decompress the archive.
+5.	Launch the program with "IP4M".<br><br>
+Note that:
+The program has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
+
+#### For MacOS users:
+1.	Install Perl (>5.8) and Perl modules "File::Basename" "Try::Tiny" "Data::Dumper" "File::Path" "Scalar::Util" "Carp" "POSIX" "FindBin" "File::Copy" "File::Copy::Recursive" "Getopt::Long" "Cwd". Mac OS X already has Perl installed, while Perl modules can be installed from the Comprehensive Perl Archive Network (CPAN).
+2.	Install R version 3.6.2 (Dark and Stormy Night) and R packages "ape" "biosigner" "Boruta" "Cairo" "car" "caret" "circlize" "ComplexHeatmap" "dplyr" "e1071" "erah" "forcats" "ggplot2" "ggpubr" "ggrepel" "gplots" "gramm4R" "gtools" "Hmisc" "KEGGgraph" "magrittr" "maptools" "metaMS" "mixOmics" "mzR" "pastecs" "pROC" "PRROC" "purrr" "pwr" "randomForest" "readr" "ropls" "stringr" "SummarizedExperiment" "tibble" "tidyr" "imputeLCMD" "ppcor" "tidyverse" "Rgraphviz" "RJSONIO". To download R from https://www.r-project.org/ and install packages from CRAN and Bioconductor.
+3.	Download "IP4M-2.0-macOS64.tar.gz" and decompress the archive.
+4.	Launch the program with "IP4M".<br><br>
+Note that:
+The program has been tested in macOS Catalina version 10.15.<br> 
 
 # Download
 1 . [IP4M.zip](http://119.136.25.134:9007/source/download?fileName=IP4M_DEV_2019.5.15_R3.6.0.zip)  
@@ -28,5 +53,5 @@ Figure 2
 
 # Bug report (contact)
 
-[wjia@cc.hawaii.edu](mailto:wjia@cc.hawaii.edu);  
+[wjia@sjtu.edu.cn](mailto:wjia@sjtu.edu.cn);  
 [chentianlu@sjtu.edu.cn](mailto:chentianlu@sjtu.edu.cn);

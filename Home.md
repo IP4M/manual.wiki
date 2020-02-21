@@ -44,11 +44,13 @@ Note that:
 The program has been tested in macOS Catalina version 10.15.<br> 
 
 # Download
-1 . [IP4M.zip](http://119.136.25.134:9007/source/download?fileName=IP4M_DEV_2019.5.15_R3.6.0.zip)  
-2 . [Demo data.zip](https://github.com/IP4M/demo.data)  
-3 . [Brief introduction](http://119.136.25.134:9007/source/download?fileName=IP4M-intro.pdf)  
-4 . [Manual.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual.pdf)  
-5 . [How to use (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
+1 . [IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)  
+2 . [IP4M-2.0-Linux64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-Linux64.tar.gz)
+3 . [IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)
+4 . [Demo data.zip](https://github.com/IP4M/demo.data)  
+5 . [Brief introduction 2.0](http://119.136.25.134:9007/source/download?fileName=IP4M-intro_2.0-20200220.pdf)  
+6 . [Manual 2.0.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf)  
+7 . [How to use (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
 
 
 # Bug report (contact)

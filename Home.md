@@ -48,7 +48,7 @@ The program has been tested in macOS Catalina version 10.15.<br>
 1 . [IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)  
 2 . [IP4M-2.0-Linux64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-Linux64.tar.gz)<br>
 3 . [IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)<br>
-4 . [Demo data.zip](https://github.com/IP4M/demo.data)  
+4 . [IP4M-2.0-Demo data.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-demo%20data.rar)  
 5 . [Brief introduction 2.0.ppt](http://119.136.25.134:9007/source/download?fileName=IP4M-intro_2.0-20200220.pdf)  
 6 . [Manual 2.0.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf)  
 7 . [How to use.mp4 (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  

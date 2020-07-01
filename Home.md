@@ -30,16 +30,16 @@ The program has been tested in Windows 7 and Windows 10.<br>
 #### For Linux users:
 1.	Download "IP4M_Ubuntu_Config.tar.gz" and decompress it.
 2.      Run "sh Quick install.sh directly" in the IP4M directory.
-2.	Download "IP4M-2.0-Linux64.tar.gz" and decompress the archive.
-3.	Launch the program with "IP4M".<br><br>
+3.	Download "IP4M-2.0-Linux64.tar.gz" and decompress the archive.
+4.	Launch the program with "IP4M".<br><br>
 Note that:
 The program has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
 
 #### For MacOS users:
 1. 	Download "IP4M_Mac_Config.tar.gz" and decompress it.
 2.      Run "sh Quick install.sh directly" in the IP4M directory.
-2.	Download "IP4M-2.0-macOS64.tar.gz" and decompress the archive.
-3.	Launch the program with "IP4M".<br><br>
+3.	Download "IP4M-2.0-macOS64.tar.gz" and decompress the archive.
+4.	Launch the program with "IP4M".<br><br>
 Note that:
 The program has been tested in macOS Catalina version 10.15.<br> 
 
@@ -47,8 +47,8 @@ The program has been tested in macOS Catalina version 10.15.<br>
 1 . [IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)  
 2 . [IP4M-2.0-Linux64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-Linux64.tar.gz)<br>
 3 . [IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)<br>
-4 . [IP4M_Ubuntu_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Ubuntu_Config.tar.gz)
-5 . [IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)
+4 . [IP4M_Ubuntu_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Ubuntu_Config.tar.gz)  
+5 . [IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)  
 6 . [IP4M-2.0-Demo data.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-demo%20data.rar)  
 7 . [Brief introduction 2.0.ppt](http://119.136.25.134:9007/source/download?fileName=IP4M-intro_2.0-20200220.pdf)  
 8 . [Manual 2.0.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf)  

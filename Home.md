@@ -29,7 +29,8 @@ The program has been tested in Windows 7 and Windows 10.<br>
 
 #### For Linux users:
 1.	Download "IP4M_Ubuntu_Config.tar.gz" and decompress it.
-2.      Run "sh quick_install.sh" in the IP4M directory. 
+3.	Download "IP4M-2.0-Linux64.tar.gz" and decompress the archive.
+2.      Run "sh quick_install.sh" in the IP4M directory.
 3.	Download "IP4M-2.0-Linux64.tar.gz" and decompress the archive.
 4.	Launch the program with "IP4M".<br><br>
 Note that:

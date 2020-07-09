@@ -51,6 +51,41 @@ Note that:The program has been tested in macOS Catalina version 10.15.<br>
 
 # Brief Manual
 ## See a detailed manual (.pdf) here.
+#### 1.Interface structure and workflow
+The software interface includes four parts: tools window, main window, task window and file window.
+Workflow (Fig. 3): select a tool in tools window–> Set parameters and execute in main window –> View running status in task window –> View results in main and file window.
+![](https://github.com/IP4M/manual/blob/master/img/fig3.png)
+Fig.3 Workflow of usage 
+
+Specific steps:
+1) In the tools window, double-click the tool you want to use and the parameters setting panel will pop up automatically (fig. 4).
+
+![](https://github.com/IP4M/manual/blob/master/img/fig4.png)
+Fig.4 Select a tool
+
+2) Use the default parameters or edit them as you want. Click the “Execute” button to run and the corresponding task information will appear in the task window (fig. 5).
+![](https://github.com/IP4M/manual/blob/master/img/fig5.png)
+Fig.5 Execute the task
+
+3) When the task is finished, double-click the task to view the list of result files in main window and file window (Fig.6). Click the files to view the specific results (Fig.7).
+![](https://github.com/IP4M/manual/blob/master/img/fig6.png)
+Fig.6 View the results 1
+![](https://github.com/IP4M/manual/blob/master/img/fig7.png)
+Fig.7 View the results 2
+
+4) If the task has failed, you can double-click the task item to view the log information (fig. 8). 
+![](https://github.com/IP4M/manual/blob/master/img/fig8.png)
+Fig.8 View the log information
+
+5) Right-click on the task item and select ‘Rerun’ to edit the inputs and/or parameters as the error messages and then re-run the task (fig. 9).
+![](https://github.com/IP4M/manual/blob/master/img/fig9.png)
+Fig.9 Rerun the task
+
+#### 2.Input files and formats
+Raw data of mzXML, mzML and NetCDF formats and other files (peak table, sample information, compound list etc.) of tab-delimited text format are supported. 
+The free software msconvert of ProteoWizard (http://proteowizard.sourceforge.net/) is recommended for converting raw data files from various instrument vendors to mzXML, mzML format. 
+Table 1 The input files and formats for the modules.
+
 
 
 

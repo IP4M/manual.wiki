@@ -279,6 +279,83 @@ Table 1 The input files and formats for the modules.
 </tbody>
 </table>
 </escape>
+
+# Example of input files
+#### 1) Peak table (file1)
+![](https://github.com/IP4M/manual/blob/master/img/example1.png)
+
+#### 2) Peak table (file2)
+![](https://github.com/IP4M/manual/blob/master/img/example2.png)
+
+#### 3) msp file (file3)
+![](https://github.com/IP4M/manual/blob/master/img/example3.png)
+
+#### 4) Sample-to-QC design file (file4)
+![](https://github.com/IP4M/manual/blob/master/img/example4.png)
+
+#### 5) One-column metabolite list file (file5)
+![](https://github.com/IP4M/manual/blob/master/img/example5.png)
+
+#### 6) Sample-to-group design file (file6)
+![](https://github.com/IP4M/manual/blob/master/img/example6.png)
+
+#### 7) Compound ID mapping results (file7)
+![](https://github.com/IP4M/manual/blob/master/img/example7.png)
+
+#### 8) Microbiome table (file8)
+![](https://github.com/IP4M/manual/blob/master/img/example8.png)
+
+#### 9) Data of covariates (file9)
+![](https://github.com/IP4M/manual/blob/master/img/example9.png)
+
+#### 10)Distance matrix (file10)
+![](https://github.com/IP4M/manual/blob/master/img/example10.png)
+
+#### 11) Identifiers list file (file11)
+![](https://github.com/IP4M/manual/blob/master/img/example11.png)
+
+# 3.Demos of the outputs of main modules 
+All the intermediate and final results are exported as .txt (data and tables) or .pdf (figures) files.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig10.png)
+Figure10. Outputs of LC-MS preprocessing (peak identification)
+
+![](https://github.com/IP4M/manual/blob/master/img/fig11.png)
+Figure11. Outputs of GC-MS peak annotation with the identified peak table and detailed information files.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig12.png)
+Figure12. Basic statistics computation.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig13.png)
+Figure13. Results of t-test.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig14.png)
+Figure14. The results by OPLSDA
+
+![](https://github.com/IP4M/manual/blob/master/img/fig15.png)
+Figure15. The results by SVM.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig16.png)
+Figure16. The results by Boruta.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig17.png)
+Figure17. The results by Biosgner.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig18.png)
+Figure18. Compound ID mapping.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig19.png)
+Figure19. Pathway bubble plot and pathway bar plot.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig20.png)
+Figure20. Outputs of LC-MS preprocessing workflow.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig21.png)
+Figure21. outputs of statistical analysis workflow.
+
+![](https://github.com/IP4M/manual/blob/master/img/fig21.png)
+Figure22. outputs of other tools.
+
 # Bug report (contact)
 
 [wjia@sjtu.edu.cn](mailto:wjia@sjtu.edu.cn);  

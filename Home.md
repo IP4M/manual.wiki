@@ -85,74 +85,203 @@ Fig.9 Rerun the task
 Raw data of mzXML, mzML and NetCDF formats and other files (peak table, sample information, compound list etc.) of tab-delimited text format are supported. 
 The free software msconvert of ProteoWizard (http://proteowizard.sourceforge.net/) is recommended for converting raw data files from various instrument vendors to mzXML, mzML format. 
 Table 1 The input files and formats for the modules.
-| Module                                  | Tool                                                 | Input file (example file)               |
-| --------------------------------------- | ---------------------------------------------------- | --------------------------------------- |
-| Raw data preprocessing                  | LC-MS preprocessing                                  | cdf / mzXML / mzML                      |
-|                                         | GC-MS preprocessing                                  |                                         |
-| Peak annotation                         | LC-MS peak annotation                                | Peak table (file1)                      |
-|                                         | GC-MS peak annotation                                | Peak table (file1); msp (file3)         |
-| Peak table operations                   | Variable expansion                                   | Peak table with compound name (file2)   |
-|                                         | Outlier processing                                   | Peak table (file2)                      |
-|                                         | Zero filling                                         |                                         |
-|                                         | Normalization                                        | Peak table (file2);                     |
-| Sample-to-QC design file (file4)        | Sample-to-QC design file (file4)                     | Sample-to-QC design file (file4)        |
-|                                         | Basic statistics summary                             | Peak table (file2)                      |
-|                                         | Retrieve rows from peak table                        | Peak table (file2);                     |
-| One-column metabolite list file (file5) | One-column metabolite list file (file5)              | One-column metabolite list file (file5) |
-|                                         | Row averages by gorups                               | Peak table (file2);                     |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-|                                         | Transformation                                       | Peak table (file2)                      |
-|                                         |                                                      |                                         |
-|                                         | Merge tables                                         |                                         |
-| Statistical analysis                    | Student T-test                                       | Peak table (file2);                     |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-|                                         | Wilcoxon-test                                        |                                         |
-|                                         | Analysis of variance                                 |                                         |
-|                                         | Kruskal-Wallis rank sum test                         |                                         |
-|                                         | PCA                                                  | Peak table (file2)                      |
-|                                         | PLSDA                                                | Peak table (file2);                     |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-|                                         | OPLSDA                                               |                                         |
-|                                         | SVM                                                  |                                         |
-|                                         | RF                                                   |                                         |
-|                                         | Boruta                                               |                                         |
-|                                         | Biosigner                                            |                                         |
-| Pathway and enrichment analysis         | Compounds ID mapping                                 | One-column metabolite list file (file5) |
-|                                         | Pathway analysis                                     | Compound ID mapping results (file7)     |
-|                                         | Enrichment analysis                                  |                                         |
-| workflow                                | GC-MS data preprocessing workflow                    | cdf / mzXML / mzML                      |
-|                                         |                                                      |                                         |
-|                                         | LC-MS data preprocessing                             |                                         |
-| workflow                                |                                                      | workflow                                |
-|                                         | Statistical analysis                                 | Peak table (file2);                     |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-|                                         | Pathway and enrichment analysis                      | One-column metabolite list file (file5) |
-| Other tools                             | GLM on two groups                                    | Peak table (file2);                     |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-|                                         | ROC analysis                                         |                                         |
-|                                         | Hierarchical cluster analysis                        | Peak table (file2)                      |
-|                                         |                                                      |                                         |
-|                                         | Plot heatmap                                         |                                         |
-|                                         | Subcluster analysis                                  |                                         |
-| Correlation ana distance analysis       | Intra features correlation                           | Peak table (file2)                      |
-|                                         |                                                      |                                         |
-|                                         | Inter features correlation                           |                                         |
-|                                         | Inter features partial correlation                   |                                         |
-|                                         | Intercorrelation between metabolomics and microbiome | Peak table (file2);                     |
-| Microbiome table (file8)                | Microbiome table (file8)                             | Microbiome table (file8)                |
-| Data of covariates (file9)              | Data of covariates (file9)                           | Data of covariates (file9)              |
-|                                         | Generate distance matrix                             | Peak table (file2)                      |
-|                                         | Make distance heatmap                                | Distance matrix (file10)                |
-|                                         | Retrieve pairs for Cytoscape                         | Distance or correlation matrix (file10) |
-| Plotting tools                          | Plot venn diagram                                    | Identifiers list file (file11)          |
-|                                         | Pairwise scatter plot                                | Peak table (file2)                      |
-|                                         | Box plot                                             |                                         |
-|                                         | Line or bar chart                                    |                                         |
-|                                         | Violin plot                                          | Peak table (file2)                      |
-| Sample-to-group design file (file6)     | Sample-to-group design file (file6)                  | Sample-to-group design file (file6)     |
-
-
-
+<escape>
+<table>
+<thead>
+  <tr>
+    <th>Module</th>
+    <th>Tool</th>
+    <th>Input file (example file)</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2">Raw data preprocessing</td>
+    <td>LC-MS preprocessing</td>
+    <td rowspan="2">cdf / mzXML / mzML</td>
+  </tr>
+  <tr>
+    <td>GC-MS preprocessing</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Peak annotation</td>
+    <td>LC-MS peak annotation</td>
+    <td>Peak table (file1)</td>
+  </tr>
+  <tr>
+    <td>GC-MS peak annotation</td>
+    <td>Peak table (file1); msp (file3)</td>
+  </tr>
+  <tr>
+    <td rowspan="9">Peak table operations</td>
+    <td>Variable expansion</td>
+    <td>Peak table with compound name (file2)</td>
+  </tr>
+  <tr>
+    <td>Outlier processing</td>
+    <td rowspan="2">Peak table (file2)</td>
+  </tr>
+  <tr>
+    <td>Zero filling</td>
+  </tr>
+  <tr>
+    <td>Normalization </td>
+    <td>Peak table (file2);<br>Sample-to-QC design file (file4)</td>
+  </tr>
+  <tr>
+    <td>Basic statistics summary</td>
+    <td>Peak table (file2)</td>
+  </tr>
+  <tr>
+    <td>Retrieve rows from peak table</td>
+    <td>Peak table (file2);<br>One-column metabolite list file (file5)</td>
+  </tr>
+  <tr>
+    <td>Row averages by gorups</td>
+    <td>Peak table (file2);<br>Sample-to-group design file (file6)</td>
+  </tr>
+  <tr>
+    <td>Transformation </td>
+    <td rowspan="2">Peak table (file2)<br> </td>
+  </tr>
+  <tr>
+    <td>Merge tables </td>
+  </tr>
+  <tr>
+    <td rowspan="11">Statistical analysis</td>
+    <td>Student T-test</td>
+    <td rowspan="4">Peak table (file2);<br>Sample-to-group design file (file6)</td>
+  </tr>
+  <tr>
+    <td>Wilcoxon-test</td>
+  </tr>
+  <tr>
+    <td>Analysis of variance </td>
+  </tr>
+  <tr>
+    <td>Kruskal-Wallis rank sum test</td>
+  </tr>
+  <tr>
+    <td>PCA</td>
+    <td>Peak table (file2)</td>
+  </tr>
+  <tr>
+    <td>PLSDA</td>
+    <td rowspan="6">Peak table (file2);<br>Sample-to-group design file (file6)</td>
+  </tr>
+  <tr>
+    <td>OPLSDA</td>
+  </tr>
+  <tr>
+    <td>SVM</td>
+  </tr>
+  <tr>
+    <td>RF</td>
+  </tr>
+  <tr>
+    <td>Boruta</td>
+  </tr>
+  <tr>
+    <td>Biosigner </td>
+  </tr>
+  <tr>
+    <td rowspan="3">Pathway and enrichment analysis</td>
+    <td>Compounds ID mapping</td>
+    <td>One-column metabolite list file (file5)</td>
+  </tr>
+  <tr>
+    <td>Pathway analysis </td>
+    <td rowspan="2">Compound ID mapping results (file7)</td>
+  </tr>
+  <tr>
+    <td>Enrichment analysis</td>
+  </tr>
+  <tr>
+    <td>workflow</td>
+    <td>GC-MS data preprocessing workflow</td>
+    <td rowspan="2">cdf / mzXML / mzML<br> </td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td>LC-MS data preprocessing<br>workflow</td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td>Statistical analysis</td>
+    <td>Peak table (file2);<br>Sample-to-group design file (file6)</td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td>Pathway and enrichment analysis</td>
+    <td>One-column metabolite list file (file5)</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Other tools</td>
+    <td>GLM on two groups</td>
+    <td rowspan="2">Peak table (file2);<br>Sample-to-group design file (file6)</td>
+  </tr>
+  <tr>
+    <td>ROC analysis</td>
+  </tr>
+  <tr>
+    <td>Hierarchical cluster analysis</td>
+    <td rowspan="3">Peak table (file2)<br> </td>
+  </tr>
+  <tr>
+    <td>Plot heatmap </td>
+  </tr>
+  <tr>
+    <td>Subcluster analysis</td>
+  </tr>
+  <tr>
+    <td rowspan="7">Correlation ana distance analysis</td>
+    <td>Intra features correlation</td>
+    <td rowspan="3">Peak table (file2)<br> </td>
+  </tr>
+  <tr>
+    <td>Inter features correlation</td>
+  </tr>
+  <tr>
+    <td>Inter features partial correlation </td>
+  </tr>
+  <tr>
+    <td>Intercorrelation between metabolomics and microbiome</td>
+    <td>Peak table (file2);<br>Microbiome table (file8)<br>Data of covariates (file9)</td>
+  </tr>
+  <tr>
+    <td>Generate distance matrix</td>
+    <td>Peak table (file2)</td>
+  </tr>
+  <tr>
+    <td>Make distance heatmap</td>
+    <td>Distance matrix (file10)</td>
+  </tr>
+  <tr>
+    <td>Retrieve pairs for Cytoscape</td>
+    <td>Distance or correlation matrix (file10)</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Plotting tools</td>
+    <td>Plot venn diagram </td>
+    <td>Identifiers list file (file11)</td>
+  </tr>
+  <tr>
+    <td>Pairwise scatter plot</td>
+    <td rowspan="3">Peak table (file2)</td>
+  </tr>
+  <tr>
+    <td>Box plot</td>
+  </tr>
+  <tr>
+    <td>Line or bar chart</td>
+  </tr>
+  <tr>
+    <td>Violin plot</td>
+    <td>Peak table (file2)<br>Sample-to-group design file (file6)</td>
+  </tr>
+</tbody>
+</table>
+</escape>
 # Bug report (contact)
 
 [wjia@sjtu.edu.cn](mailto:wjia@sjtu.edu.cn);  

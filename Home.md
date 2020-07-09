@@ -21,21 +21,21 @@ Figure 2
 # Installations
 #### For Windows users:
 1.	Download "[IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)" and unzip the archive. 
-2.	Launch the program with "IP4M.exe".
+2.	Launch the program with "IP4M.exe".<br>
 Note that:All the necessary third-party binaries and libraries have been integrated already. No installation is required. Administrator privilege is required. The program has been tested in Windows 7 and Windows 10.<br>
 
 #### For Linux users:
 1.	Download "[IP4M_Ubuntu_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Ubuntu_Config.tar.gz)" and decompress it.
 2.	Download "[IP4M-2.0-Linux64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-Linux64.tar.gz)" and decompress the archive.
 3.	Run "sh quick_install.sh" in the IP4M directory.
-4.	Launch the program with "IP4M".
+4.	Launch the program with "IP4M".<br>
 Note that:The program has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
 
 #### For MacOS users:
 1. 	Download "[IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)" and decompress it.  
 2.	Download "[IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)" and decompress the archive.
 3.	Run "sh quick_install.sh" in the IP4M directory.  
-4.	Launch the program with "IP4M".
+4.	Launch the program with "IP4M".<br>
 Note that:The program has been tested in macOS Catalina version 10.15.<br> 
 
 # Download

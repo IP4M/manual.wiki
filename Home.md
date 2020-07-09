@@ -50,7 +50,7 @@ Note that:The program has been tested in macOS Catalina version 10.15.<br>
 9 . [How to use.mp4 (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
 
 # Brief Manual
-## See a detailed manual (.pdf) here.
+## See a detailed manual (.pdf) [here](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf) .
 #### 1.Interface structure and workflow
 The software interface includes four parts: tools window, main window, task window and file window.
 Workflow (Fig. 3): select a tool in tools window–> Set parameters and execute in main window –> View running status in task window –> View results in main and file window.

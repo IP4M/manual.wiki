@@ -4,9 +4,9 @@ IP4M is an integrated platform for mass spectrometry-based metabolomics data ana
 The strengths of IP4M are comprehensive functions and useful tools, rich knowledgebase, and options for customizable operations and integrated workflows. In the near future, some of the modules will be moved to an online platform. Comparing with existing non-commercial tools, IP4M made a step forward in 3 aspects. 1) Some ratio variables (intensity of product / intensity of substrate) will be generated and be involved in differential and correlation analysis. These ratios, which may reflect partially the acivity of metabolic enzymes and reactions, provided broader information than that of original metabolomics data. 2) A new method (GRaMM), which was designed and developed recently for the inter-correlation detection between metabolome and microbiome has been embedded. 3) The pathway analysis module with rich knowledgebase and extended algorithms is beneficial to data interpretation. Some demo outputs are shown as figure 2.<br> <br>
 
 
-![](https://github.com/IP4M/manual/blob/master/img/image1.png)
+![](https://github.com/IP4M/manual/blob/master/img/fig1.png)
 Figure 1<br><br>
-![](https://github.com/IP4M/manual/blob/master/img/image2.png)<br>
+![](https://github.com/IP4M/manual/blob/master/img/fig2.png)<br>
 
 Figure 2
 

@@ -197,21 +197,18 @@ Table 1 The input files and formats for the modules.
     <td>Enrichment analysis</td>
   </tr>
   <tr>
-    <td>workflow</td>
+    <td rowspan="4">workflow</td>
     <td>GC-MS data preprocessing workflow</td>
     <td rowspan="2">cdf / mzXML / mzML<br> </td>
   </tr>
   <tr>
-    <td> </td>
     <td>LC-MS data preprocessing<br>workflow</td>
   </tr>
   <tr>
-    <td> </td>
     <td>Statistical analysis</td>
     <td>Peak table (file2);<br>Sample-to-group design file (file6)</td>
   </tr>
   <tr>
-    <td> </td>
     <td>Pathway and enrichment analysis</td>
     <td>One-column metabolite list file (file5)</td>
   </tr>

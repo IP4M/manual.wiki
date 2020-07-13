@@ -46,11 +46,11 @@ Note that:The program has been tested in macOS Catalina version 10.15.<br>
 5 . [IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)  
 6 . [IP4M-2.0-Demo data.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-demo%20data.rar)  
 7 . [Brief introduction 2.0.ppt](http://119.136.25.134:9007/source/download?fileName=IP4M-intro_2.0-20200220.pdf)  
-8 . [Manual 2.0.pdf](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf)  
+8 . [Manual 2.0.pdf](http://119.136.25.134:9007/source/download?fileName=20200713-IP4M.manual_2.0.pdf)  
 9 . [How to use.mp4 (video)](http://119.136.25.134:9007/source/download?fileName=IP4M.vedio.mp4)  
 
 # Brief Manual
-## See a detailed manual (.pdf) [here](http://119.136.25.134:9007/source/download?fileName=IP4M.manual_2.0-20200220.pdf) .
+## See a detailed manual (.pdf) [here](http://119.136.25.134:9007/source/download?fileName=20200713-IP4M.manual_2.0.pdf) .
 #### 1.Interface structure and workflow
 The software interface includes four parts: tools window, main window, task window and file window.
 Workflow (Fig. 3): select a tool in tools window–> Set parameters and execute in main window –> View running status in task window –> View results in main and file window.

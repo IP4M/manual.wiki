@@ -35,7 +35,7 @@ Note: The programme has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
 1. 	Download "[IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)" and decompress it.  
 2.	Download "[IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)" and decompress the archive.
 3.	Run "sh quick_install.sh" in the IP4M directory.  
-4.	Launch the programmr with "IP4M".<br>
+4.	Launch the programme with "IP4M".<br>
 Note: The programme has been tested in macOS Catalina version 10.15.<br> 
 
 # Download

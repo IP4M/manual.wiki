@@ -54,23 +54,23 @@ Note: The programme has been tested in macOS Catalina version 10.15.<br>
 The software interface includes four parts: tools window, main window, task window and file window.
 Workflow (Fig. 3): select a tool in tools window–> Set parameters and execute in main window –> View running status in task window –> View results in main and file window.
 ![](https://github.com/IP4M/manual/blob/master/img/fig3.png)
-Fig.3 Workflow of usage 
+Fig. 3 Workflow of usage 
 
 Specific steps:
 1) In the tools window, double-click the tool you want to use and the parameters setting panel will pop up automatically (Fig. 4).
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig4.png)
-Fig.4 Select a tool
+Fig. 4 Select a tool
 
 2) Use the default parameters or edit them as you want. Click the “Execute” button to run and the corresponding task information will appear in the task window (Fig. 5).
 ![](https://github.com/IP4M/manual/blob/master/img/fig5.png)
-Fig.5 Execute the task
+Fig. 5 Execute the task
 
 3) When the task is finished, double-click the task to view the list of result files in main window and file window (Fig. 6). Click the files to view the specific results (Fig. 7).
 ![](https://github.com/IP4M/manual/blob/master/img/fig6.png)
-Fig.6 View the results 1
+Fig. 6 View the results 1
 ![](https://github.com/IP4M/manual/blob/master/img/fig7.png)
-Fig.7 View the results 2
+Fig. 7 View the results 2
 
 4) If the task has failed, you can double-click the task item to view the log information (Fig. 8). 
 ![](https://github.com/IP4M/manual/blob/master/img/fig8.png)
@@ -78,7 +78,7 @@ Fig. 8 View the log information
 
 5) Right-click on the task item and select ‘Rerun’ to edit the inputs and/or parameters as the error messages and then re-run the task (Fig. 9).
 ![](https://github.com/IP4M/manual/blob/master/img/fig9.png)
-Fig.9 Rerun the task
+Fig. 9 Rerun the task
 
 #### 2.Input files and formats
 Raw data of mzXML, mzML and NetCDF formats and other files (peak table, sample information, compound list) of tab-delimited text format are supported. 
@@ -317,43 +317,43 @@ Table 1 The input files and formats for the modules.
 All the intermediate and final results are exported as .txt (data and tables) or .pdf (figures) files.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig10.png)
-Figure10. Outputs of LC-MS preprocessing (peak identification)
+Figure. 10. Outputs of LC-MS preprocessing (peak identification)
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig11.png)
-Figure11. Outputs of GC-MS peak annotation with the identified peak table and detailed information files.
+Figure. 11. Outputs of GC-MS peak annotation with the identified peak table and detailed information files.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig12.png)
-Figure12. Basic statistics computation.
+Figure. 12. Basic statistics computation.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig13.png)
-Figure13. Results of t-test.
+Figure. 13. Results of t-test.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig14.png)
-Figure14. The results by OPLSDA
+Figure. 14. The results by OPLSDA
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig15.png)
-Figure15. The results by SVM.
+Figure. 15. The results by SVM.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig16.png)
-Figure16. The results by Boruta.
+Figure. 16. The results by Boruta.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig17.png)
-Figure17. The results by Biosgner.
+Figure. 17. The results by Biosgner.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig18.png)
-Figure18. Compound ID mapping.
+Figure. 18. Compound ID mapping.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig19.png)
-Figure19. Pathway bubble plot and pathway bar plot.
+Figure. 19. Pathway bubble plot and pathway bar plot.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig20.png)
-Figure20. Outputs of LC-MS preprocessing workflow.
+Figure. 20. Outputs of LC-MS preprocessing workflow.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig21.png)
-Figure21. outputs of statistical analysis workflow.
+Figure. 21. outputs of statistical analysis workflow.
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig21.png)
-Figure22. outputs of other tools.
+Figure. 22. outputs of other tools.
 
 # Bug report (contact)
 

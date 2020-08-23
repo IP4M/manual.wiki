@@ -1,7 +1,7 @@
 # Introduction
 #### IP4M: An integrated platform for mass spectrometry-based metabolomics data analysis
-IP4M is an integrated platform for mass spectrometry-based metabolomics data analysis. It contains 62 independent tools which cover almost all the basic and advanced demands of computational metabolomics, including raw data visualization and peak picking, peak identification, peak table preprocessing, difference analysis, correlation analysis, cluster and sub-cluster analysis, linear regression analysis, pathway and enrichment analysis, ROC analysis, Venn analysis, sample size and power analysis, and many others (figure 1).<br> <br>
-The strengths of IP4M are comprehensive functions and useful tools, rich knowledgebase, and options for customizable operations and integrated workflows. In the near future, some of the modules will be moved to an online platform. Comparing with existing non-commercial tools, IP4M made a step forward in 3 aspects. 1) Some ratio variables (intensity of product / intensity of substrate) will be generated and be involved in differential and correlation analysis. These ratios, which may reflect partially the acivity of metabolic enzymes and reactions, provided broader information than that of original metabolomics data. 2) A new method (GRaMM), which was designed and developed recently for the inter-correlation detection between metabolome and microbiome has been embedded. 3) The pathway analysis module with rich knowledgebase and extended algorithms is beneficial to data interpretation. Some demo outputs are shown as figure 2.<br> <br>
+IP4M is an integrated platform for mass spectrometry-based metabolomics data analysis. It contains 62 independent tools that cover almost all the basic and advanced demands of computational metabolomics, including raw data visualization and peak picking, peak identification, peak table preprocessing, difference analysis, correlation analysis, cluster and sub-cluster analysis, linear regression analysis, pathway and enrichment analysis, ROC analysis, Venn analysis, sample size and power analysis, and many others (Figure 1).<br> <br>
+The strengths of IP4M are comprehensive functions and useful tools, rich knowledgebase, and options for customizable operations and integrated workflows. In the near future, some of the modules will be moved to an online platform. Compared with existing non-commercial tools, IP4M makes advances in 3 aspects. 1) Some ratio variables (intensity of product / intensity of substrate) will be generated and be involved in differential and correlation analysis. These ratios, which may  partially reflect the activity of metabolic enzymes and reactions, provide broader information than that of original metabolomics data. 2) A new method (GRaMM), which was designed and developed recently for the inter-correlation detection between metabolome and microbiome data has been embedded. 3) The pathway analysis module with rich knowledgebase and extended algorithms is beneficial to data interpretation. Some demo outputs are shown as Figure 2.<br> <br>
 
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig1.png)
@@ -21,22 +21,22 @@ Figure 2
 # Installations
 #### For Windows users:
 1.	Download "[IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)" and unzip the archive. 
-2.	Launch the program with "IP4M.exe".<br>
-Note that:All the necessary third-party binaries and libraries have been integrated already. No installation is required. Administrator privilege is required. The program has been tested in Windows 7 and Windows 10.<br>
+2.	Launch the programme with "IP4M.exe".<br>
+Note: All the necessary third-party binaries and libraries have been integrated already. No installation is required. Administrator privilege is required. The programme has been tested in Windows 7 and Windows 10.<br>
 
 #### For Linux users:
 1.	Download "[IP4M_Ubuntu_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Ubuntu_Config.tar.gz)" and decompress it.
 2.	Download "[IP4M-2.0-Linux64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-Linux64.tar.gz)" and decompress the archive.
 3.	Run "sh quick_install.sh" in the IP4M directory.
-4.	Launch the program with "IP4M".<br>
-Note that:The program has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
+4.	Launch the programme with "IP4M".<br>
+Note: The programme has been tested in Ubuntu 16.04 and Ubuntu 18.04.<br>
 
 #### For MacOS users:
 1. 	Download "[IP4M_Mac_Config.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M_Mac_Config.tar.gz)" and decompress it.  
 2.	Download "[IP4M-2.0-macOS64.tar.gz](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-macOS64.tar.gz)" and decompress the archive.
 3.	Run "sh quick_install.sh" in the IP4M directory.  
-4.	Launch the program with "IP4M".<br>
-Note that:The program has been tested in macOS Catalina version 10.15.<br> 
+4.	Launch the programmr with "IP4M".<br>
+Note: The programme has been tested in macOS Catalina version 10.15.<br> 
 
 # Download
 1 . [IP4M-2.0-windows64.zip](http://119.136.25.134:9007/source/download?fileName=IP4M-2.0-windows64.zip)  
@@ -57,32 +57,32 @@ Workflow (Fig. 3): select a tool in tools window–> Set parameters and execute 
 Fig.3 Workflow of usage 
 
 Specific steps:
-1) In the tools window, double-click the tool you want to use and the parameters setting panel will pop up automatically (fig. 4).
+1) In the tools window, double-click the tool you want to use and the parameters setting panel will pop up automatically (Fig. 4).
 
 ![](https://github.com/IP4M/manual/blob/master/img/fig4.png)
 Fig.4 Select a tool
 
-2) Use the default parameters or edit them as you want. Click the “Execute” button to run and the corresponding task information will appear in the task window (fig. 5).
+2) Use the default parameters or edit them as you want. Click the “Execute” button to run and the corresponding task information will appear in the task window (Fig. 5).
 ![](https://github.com/IP4M/manual/blob/master/img/fig5.png)
 Fig.5 Execute the task
 
-3) When the task is finished, double-click the task to view the list of result files in main window and file window (Fig.6). Click the files to view the specific results (Fig.7).
+3) When the task is finished, double-click the task to view the list of result files in main window and file window (Fig. 6). Click the files to view the specific results (Fig. 7).
 ![](https://github.com/IP4M/manual/blob/master/img/fig6.png)
 Fig.6 View the results 1
 ![](https://github.com/IP4M/manual/blob/master/img/fig7.png)
 Fig.7 View the results 2
 
-4) If the task has failed, you can double-click the task item to view the log information (fig. 8). 
+4) If the task has failed, you can double-click the task item to view the log information (Fig. 8). 
 ![](https://github.com/IP4M/manual/blob/master/img/fig8.png)
-Fig.8 View the log information
+Fig. 8 View the log information
 
-5) Right-click on the task item and select ‘Rerun’ to edit the inputs and/or parameters as the error messages and then re-run the task (fig. 9).
+5) Right-click on the task item and select ‘Rerun’ to edit the inputs and/or parameters as the error messages and then re-run the task (Fig. 9).
 ![](https://github.com/IP4M/manual/blob/master/img/fig9.png)
 Fig.9 Rerun the task
 
 #### 2.Input files and formats
-Raw data of mzXML, mzML and NetCDF formats and other files (peak table, sample information, compound list etc.) of tab-delimited text format are supported. 
-The free software msconvert of ProteoWizard (http://proteowizard.sourceforge.net/) is recommended for converting raw data files from various instrument vendors to mzXML, mzML format. 
+Raw data of mzXML, mzML and NetCDF formats and other files (peak table, sample information, compound list) of tab-delimited text format are supported. 
+The free software msconvert of ProteoWizard (http://proteowizard.sourceforge.net/) is recommended for converting raw data files from various instrument vendors into mzXML, mzML format. 
 Table 1 The input files and formats for the modules.
 <escape>
 <table>
